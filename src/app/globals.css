@@ -1,0 +1,22 @@
+/* 3R Massfin design tokens. */
+:root {
+  --white: #ffffff;
+  --off-white: #f5f7f9;
+  --pale-blue: #e8f2f8;
+  --line: #dce3e8;
+  --blue: #004a77;
+  --blue-hover: #00375a;
+  --ink: #0f2a3d;
+  --steel: #4a6072;
+  --link: #0070ad;
+  --bright-blue: #0093d6;
+  --orange: #f26a1b;
+  --orange-text: #b04308;
+  --control-border: #9db0bd;
+  --font-heading: var(--font-jost), 'Century Gothic', Futura, sans-serif;
+  --font-body: var(--font-public-sans), Arial, sans-serif;
+  --radius: 4px;
+  --gutter: 24px;
+  --page-margin: clamp(20px, 4.45vw, 64px);
+  --page-max: 1440px;
+}
